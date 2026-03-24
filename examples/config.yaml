@@ -1,0 +1,29 @@
+default_provider: loki
+default_profile: dev
+
+profiles:
+  dev:
+    provider: loki
+    output: json
+    loki:
+      url: https://loki.example.com
+      tenant_id: team-a
+      auth_mode: bearer
+      token_env: OBS_LOKI_TOKEN
+      timeout: 15s
+      default_limit: 200
+      default_since: 1h
+      headers:
+        X-Source: obs
+
+  prod:
+    provider: loki
+    output: json
+    loki:
+      url: https://loki.prod.example.com
+      tenant_id: team-prod
+      auth_mode: bearer
+      token_env: OBS_LOKI_PROD_TOKEN
+      timeout: 20s
+      default_limit: 300
+      default_since: 30m
