@@ -89,7 +89,7 @@ Recommended sequence for agent-driven debugging:
 5. `obs tail logs ... --max-polls N --output ndjson` when incremental updates are needed.
 6. `obs loki +incident-window ...` for focused before/after context around an event.
 
-Additional agent-specific guidance lives in `docs/agent-guide.md` and `skills/`.
+Additional agent-specific guidance lives in `AGENTS.md`, `docs/agent-guide.md`, and `skills/`.
 
 ## Configuration
 
